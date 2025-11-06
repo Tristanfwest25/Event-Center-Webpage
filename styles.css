@@ -1,0 +1,103 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    font-family: 'Helvetica Neue', sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+
+}
+
+
+.navbar {
+    background-color: #353333;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row;
+    padding: 1rem;
+    overflow: hidden;
+    color: rgb(207, 19, 19);
+}
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+.nav-links li a {
+    margin: 0 1rem;
+    text-decoration: none;
+    color: inherit;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.main {
+    flex-grow: 1
+}
+.hero-section {
+    background: url('hero-image.jpg') no-repeat center center/cover;
+    height: 40vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 2rem;
+    font-size: larger;
+}
+
+.upcoming-events {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+    padding: 2rem;
+}
+.upcoming-events h2 {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 1rem;
+    font-size: 2rem;
+    color: rgb(207, 19, 19);
+}
+
+.upcoming-events .event {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    margin: 2rem 0;
+    width: 300px;
+    flex: 1;
+    padding: 2rem;
+    color: rgb(207, 19, 19);
+    background-color: #353333;
+    border: 3px solid rgb(207, 19, 19);
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgb(94, 39, 39);
+}
+
+.btn {
+    display: inline-block;
+    background-color: #353333;
+    color: rgb(207, 19, 19);
+    padding: 0.5rem 1rem;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 1rem;
+    font-weight: bold;
+    border: 2px solid rgb(207, 19, 19);
+}
+footer {
+    background-color: #353333;
+    color: rgb(207, 19, 19);
+    text-align: center;
+    padding: 1rem;
+    margin-top: auto;
+ }
