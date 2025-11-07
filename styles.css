@@ -38,32 +38,56 @@ body {
 .main {
   flex-grow: 1;
 }
-.hero-section {
-  background: url("hero-image.jpg") no-repeat center center/cover;
+.hero {
+  background: url("Images/IMG_4900.JPEG") no-repeat center center/cover;
   height: 40vh;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
+}
+.hero-section {
+  background-color: rgba(0, 0, 0, 0.6);
   text-align: center;
   text-transform: uppercase;
-  padding: 0 2rem;
+  text-shadow: #333 2px 2px 4px;
+  color: rgb(207, 19, 19);
+  padding: 3rem 2rem;
   font-size: larger;
 }
-
+.upcoming {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  background: url("Images/heavy-metal-concert-hands-up.jpg") no-repeat center
+    center/cover;
+}
 .upcoming-events {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 2rem;
+  gap: 5rem;
   padding: 2rem;
 }
 .upcoming-events h2 {
+  background-color: rgba(0, 0, 0, 0.6);
   width: 100%;
   text-align: center;
   margin-bottom: 1rem;
   font-size: 2rem;
   color: rgb(207, 19, 19);
+  text-shadow: #333 2px 2px 4px;
+}
+.upcoming-events .First-event {
+  background: url("Images/IMG_5585.JPG") no-repeat center center/cover;
+}
+.upcoming-events .Second-event {
+  background: url("Images/crowd-surfing-during-musical-performance-600nw-443156764.webp")
+    no-repeat center center/cover;
+}
+
+.upcoming-events .Third-event {
+  background: url("Images/IMG_4900.JPEG") no-repeat center center/cover;
 }
 
 .upcoming-events .event {
@@ -80,6 +104,13 @@ body {
   border: 3px solid rgb(207, 19, 19);
   border-radius: 5px;
   box-shadow: 0 4px 8px rgb(94, 39, 39);
+}
+.card-content {
+  background-color: rgba(0, 0, 0, 0.6);
+  padding: 1rem;
+  width: 200px;
+  border-radius: 5px;
+  text-align: center;
 }
 
 .btn {
@@ -100,10 +131,29 @@ footer {
   padding: 1rem;
   margin-top: auto;
 }
+.contact-btn a {
+  text-decoration: none;
+  color: inherit;
+  font-weight: bold;
+  padding: 1px 2px;
+}
+footer p {
+  margin-top: 1rem;
+}
+.about {
+  flex-grow: 1;
+  background: url("Images/concert-venue-image-2.png") no-repeat center
+    center/cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
 
 .about-us {
   padding: 2rem;
-  color: #333;
+  color: white;
+  background-color: rgba(0, 0, 0, 0.6);
   font-size: larger;
   line-height: 2.5rem;
 }
@@ -120,4 +170,127 @@ footer {
   margin: 0 auto 1rem auto;
   text-align: center;
   text-transform: uppercase;
+}
+.upcoming-events-page {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  background: url("Images/heavy-metal-concert-hands-up.jpg") no-repeat center
+    center/cover;
+  background-color: #575555;
+  gap: 2rem;
+  padding: 2rem;
+  min-height: 100vh;
+}
+.upcoming-events-page h2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 350px;
+  text-align: center;
+  padding: 0 60rem;
+  margin-right: 10rem;
+  margin-left: 10rem;
+  margin-bottom: 0.1rem;
+  font-size: 2.5rem;
+  color: rgb(207, 19, 19);
+  text-shadow: #333 2px 2px 4px;
+  background-color: rgba(0, 0, 0, 0.6);
+}
+
+.upcoming-events-page .First-event {
+  background: url("Images/IMG_5585.JPG") no-repeat center center/cover;
+}
+.upcoming-events-page .Second-event {
+  background: url("Images/crowd-surfing-during-musical-performance-600nw-443156764.webp")
+    no-repeat center center/cover;
+}
+
+.upcoming-events-page .Third-event {
+  background: url("Images/IMG_4900.JPEG") no-repeat center center/cover;
+}
+.upcoming-events-page .Fourth-event {
+  background: url("Images/IMG_4208.JPG") no-repeat center center/cover;
+}
+
+.upcoming-events-page .Fifth-event {
+  background: url("Images/IMG_5588.JPG") no-repeat center center/cover;
+}
+.upcoming-events-page .Sixth-event {
+  background: url("Images/IMG_4476.JPEG") no-repeat center center/cover;
+}
+
+.upcoming-events-page .Seventh-event {
+  background: url("Images/IMG_5587.JPG") no-repeat center center/cover;
+}
+
+.upcoming-events-page .Eighth-event {
+  background: url("Images/singer-jumping.jpg") no-repeat center center/cover;
+}
+
+.upcoming-events-page .event {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  align-items: center;
+  margin: 2rem;
+  width: 300px;
+  flex: 1;
+  padding: 2rem;
+  color: rgb(207, 19, 19);
+  background-color: #353333;
+  border: 3px solid rgb(207, 19, 19);
+  border-radius: 5px;
+  box-shadow: 0 4px 8px rgb(94, 39, 39);
+}
+.contact-main {
+  flex-grow: 1;
+  background: url("Images/Concert-Venues-for-Music-Lovers-San-Diego-The-Music-Box-1024x576.jpg")
+    no-repeat center center/cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
+form {
+  background-color: #353333;
+  color: rgb(207, 19, 19);
+  padding: 2rem;
+  border-radius: 5px;
+  max-width: 400px;
+  margin: 2rem auto;
+}
+form label {
+  display: block;
+  margin-bottom: 0.1rem;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+form input[type="text"],
+form input[type="email"] {
+  width: 100%;
+  padding: 0.5rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+form input[type="submit"] {
+  background-color: rgb(207, 19, 19);
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+}
+form input[type="submit"]:hover {
+  background-color: darken(rgb(207, 19, 19), 10%);
+}
+form textarea {
+  width: 100%;
+  height: 100px;
+  padding: 0.5rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
 }
