@@ -4,7 +4,6 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
-    <link rel="stylesheet" href="styles.css" class="styles" />
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
@@ -12,6 +11,7 @@
       crossorigin="anonymous"
       referrerpolicy="no-referrer"
     />
+    <link rel="stylesheet" href="styles.css" class="styles" />
   </head>
   <body>
     <header>
@@ -20,11 +20,13 @@
           <h2>Freak</h2>
           <h3>Concert Hall</h3>
         </div>
-        <nav>
+        <i class="fas fa-bars menu-toggle" onclick="toggleMenu()"></i>
+        <nav id="menu" class="menu">
           <ul class="nav-links">
             <li><a href="index.html">Home</a></li>
             <li><a href="about.html">About</a></li>
             <li><a href="events.html">Events</a></li>
+            <li><a href="menu.html">Menu</a></li>
             <li><a href="contact.html">Contact</a></li>
           </ul>
         </nav>
@@ -82,5 +84,12 @@
       </section>
       <p>&copy; 2023 Freak Concert Hall. All rights reserved.</p>
     </footer>
+
+    <script>
+      function toggleMenu() {
+        const menu = document.getElementById("menu");
+        menu.classList.toggle("active");
+      }
+    </script>
   </body>
 </html>

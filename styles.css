@@ -23,6 +23,11 @@ body {
   overflow: hidden;
   color: rgb(207, 19, 19);
 }
+.menu {
+  display: flex;
+  align-items: center;
+}
+
 .nav-links {
   display: flex;
   list-style: none;
@@ -34,6 +39,41 @@ body {
   font-weight: bold;
   font-size: 1.2rem;
 }
+
+/*Hamburger Menu Icon*/
+.menu-toggle {
+  font-size: 2rem;
+  cursor: pointer;
+  color: rgb(207, 19, 19);
+  display: none; /* Hidden by default unless in mobile view */
+}
+@media (max-width: 599px) {
+  /* Show hamburger icon on small screens */
+  .menu-toggle {
+    display: block;
+  }
+  /*Hide the menu*/
+  .menu {
+    display: none;
+    flex-direction: column;
+    position: absolute; 
+    top: 105px; /* position below the navbar */
+    background-color: #353333;
+    left: 0;
+    right: 0;
+    padding: 20px 0px;
+    z-index: 1; /* Ensure it appears above other content */
+  }
+  /*Show the menu when active*/
+  .menu.active {
+    display: flex;
+  }
+  .nav-links {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
 
 .main {
   flex-grow: 1;
@@ -71,7 +111,9 @@ body {
 }
 .upcoming-events h2 {
   background-color: rgba(0, 0, 0, 0.6);
-  width: 100%;
+  width: 50%;
+  margin-left: 20rem;
+  margin-right: 20rem;
   text-align: center;
   margin-bottom: 1rem;
   font-size: 2rem;
@@ -233,8 +275,8 @@ footer p {
   flex-wrap: wrap;
   justify-content: space-around;
   align-items: center;
-  margin: 2rem;
-  width: 300px;
+  margin: 1rem;
+  width: 280px;
   flex: 1;
   padding: 2rem;
   color: rgb(207, 19, 19);

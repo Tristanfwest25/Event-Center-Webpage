@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="styles.css" class="styles" />
+  </head>
+  <body>
+    <header>
+      <div class="navbar">
+        <div class="logo">
+          <h2>Freak</h2>
+          <h3>Concert Hall</h3>
+        </div>
+        <i class="fas fa-bars menu-toggle" onclick="toggleMenu()"></i>
+        <nav id="menu" class="menu">
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="drink-menu">
+        <table>
+          <caption>
+            Drink Menu
+          </caption>
+          <tr>
+            <th>Drink</th>
+            <th>Price</th>
+          </tr>
+          <tr>
+            <td>Beer</td>
+            <td>$5.00</td>
+          </tr>
+          <tr>
+            <td>Cocktail</td>
+            <td>$8.00</td>
+          </tr>
+          <tr>
+            <td>Soft Drink</td>
+            <td>$3.00</td>
+          </tr>
+          <tr>
+            <td>Water</td>
+            <td>$2.00</td>
+          </tr>
+          <tr>
+            <td>Energy Drink</td>
+            <td>$4.00</td>
+          </tr>
+          <tr>
+            <td>Wine</td>
+            <td>$7.00</td>
+          </tr>
+          <tr>
+            <td>NA Beer</td>
+            <td>$5.00</td>
+          </tr>
+        </table>
+      </section>
+    </main>
+
+    <footer>
+      <section class="contact">
+        <h1>SCREAM AT US!</h1>
+        <button class="contact-btn">
+          <a href="contact.html">Smash This Button!</a>
+        </button>
+      </section>
+      <p>&copy; 2023 Freak Concert Hall. All rights reserved.</p>
+    </footer>
+
+    <script>
+      function toggleMenu() {
+        const menu = document.getElementById("menu");
+        menu.classList.toggle("active");
+      }
+    </script>
+  </body>
+</html>
