@@ -133,20 +133,17 @@ header {
   width: 100%;
   height: 200px;
   object-fit: cover;
-  border-radius: 5px;
 }
 .upcoming-events .Second-event img {
   width: 100%;
   height: 200px;
   object-fit: cover;
-  border-radius: 5px;
 }
 
 .upcoming-events .Third-event img {
   width: 100%;
   height: 200px;
   object-fit: cover;
-  border-radius: 5px;
 }
 
 .upcoming-events .event {
@@ -166,6 +163,7 @@ header {
 .card-content {
   padding: 1rem;
   width: 200px;
+  height: 200px;
   border-radius: 5px;
   text-align: center;
   
@@ -283,41 +281,35 @@ footer p {
   width: 100%;
   height: 200px;
   object-fit: cover;
-  border-radius: 5px;
 }
 
 .upcoming-events-page .Second-event img {
   width: 100%;
   height: 200px;
   object-fit: cover;
-  border-radius: 5px;
 }
 
 .upcoming-events-page .Third-event img {
   width: 100%;
   height: 200px;
   object-fit: cover;
-  border-radius: 5px;
 }
 
 .upcoming-events-page .Fourth-event img {
   width: 100%;
   height: 200px;
   object-fit: cover;
-  border-radius: 5px;
 }
 
 .upcoming-events-page .Fifth-event img {
   width: 100%;
   height: 200px;
   object-fit: cover;
-  border-radius: 5px;
 }
 .upcoming-events-page .Sixth-event img {
   width: 100%;
   height: 200px;
   object-fit: cover;
-  border-radius: 5px;
 }
 
 
@@ -325,14 +317,12 @@ footer p {
   width: 100%;
   height: 200px;
   object-fit: cover;
-  border-radius: 5px;
 }
 
 .upcoming-events-page .Eighth-event img {
   width: 100%;
   height: 200px;
   object-fit: cover;
-  border-radius: 5px;
 }
 
 .upcoming-events-page .event {
