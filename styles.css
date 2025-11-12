@@ -19,7 +19,7 @@ header {
   z-index: 1000;
 }
 .navbar {
-  background-color: #353333;
+  background-color: #000000;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -63,7 +63,7 @@ header {
     flex-direction: column;
     position: absolute; 
     top: 105px; /* position below the navbar */
-    background-color: #353333;
+    background-color: #000000;
     left: 0;
     right: 0;
     padding: 20px 0px;
@@ -98,8 +98,13 @@ header {
   text-transform: uppercase;
   text-shadow: #333 2px 2px 4px;
   color: rgb(207, 19, 19);
+  font-weight: bold;
   padding: 1rem 2rem;
   font-size: 1rem;
+}
+.hero-section h1 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
 }
 .upcoming {
   display: flex;
@@ -170,18 +175,36 @@ header {
   font-weight: bold;
   border: 2px solid rgb(207, 19, 19);
 }
+.btn:hover {
+  background-color: rgb(207, 19, 19);
+  color: #fff;
+}
 footer {
-  background-color: #353333;
+  background-color: #000000;
   color: rgb(207, 19, 19);
   text-align: center;
   padding: 1rem;
   margin-top: auto;
 }
+.contact-btn {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  padding: 1px 2px;
+  border: 2px solid rgb(207, 19, 19);
+  background-color: #353333;
+  border-radius: 3px;
+}
+.contact-btn:hover {
+  color: rgb(255, 255, 255);
+  background-color: rgb(207, 19, 19);
+}
+button:focus {
+  outline: none;
+}
 .contact-btn a {
   text-decoration: none;
   color: inherit;
-  font-weight: bold;
-  padding: 1px 2px;
 }
 footer p {
   margin-top: 1rem;
@@ -200,9 +223,10 @@ footer p {
 
 .about-us {
   padding: 2rem;
-  color: white;
+  color: rgb(207, 19, 19);
   background-color: rgba(0, 0, 0, 0.6);
-  font-size: larger;
+  font-size: 1rem;
+  font-weight: bold;
   line-height: 2.5rem;
 }
 
