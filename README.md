@@ -1,0 +1,2 @@
+#My Event Center Webpage
+I created a concert hall website using HTML and CSS elements and concepts. Included media queries and included a hamburger icon styles and proper structure to demonstrate what I have learned in Coding Temple's curriculum. I tried to keep the color scheme dark and bold to represent the energy that I feel a metal concert gives. I also got creative with some of the images using some of my own as well as a few from google. 
