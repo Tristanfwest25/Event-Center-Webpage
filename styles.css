@@ -12,7 +12,12 @@ body {
   color: #333;
   line-height: 1.6;
 }
-
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+}
 .navbar {
   background-color: #353333;
   display: flex;
@@ -80,11 +85,12 @@ body {
 }
 .hero {
   background: url("Images/IMG_4900.JPEG") no-repeat center center/cover;
-  height: 40vh;
+  height: 50vh;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
+  font-size: larger;
 }
 .hero-section {
   background-color: rgba(0, 0, 0, 0.6);
@@ -92,8 +98,8 @@ body {
   text-transform: uppercase;
   text-shadow: #333 2px 2px 4px;
   color: rgb(207, 19, 19);
-  padding: 3rem 2rem;
-  font-size: larger;
+  padding: 1rem 2rem;
+  font-size: 1rem;
 }
 .upcoming {
   display: flex;
@@ -111,12 +117,10 @@ body {
 }
 .upcoming-events h2 {
   background-color: rgba(0, 0, 0, 0.6);
-  width: 50%;
-  margin-left: 20rem;
-  margin-right: 20rem;
+  width: 100%;
   text-align: center;
   margin-bottom: 1rem;
-  font-size: 2rem;
+  font-size: 2.5rem;
   color: rgb(207, 19, 19);
   text-shadow: #333 2px 2px 4px;
 }
@@ -190,6 +194,7 @@ footer p {
   flex-direction: column;
   justify-content: center;
   align-items: center;
+  margin-top: 100px;
 }
 
 .about-us {
@@ -231,6 +236,7 @@ footer p {
   width: 350px;
   text-align: center;
   padding: 0 60rem;
+  margin-top: 8rem;
   margin-right: 10rem;
   margin-left: 10rem;
   margin-bottom: 0.1rem;
@@ -301,7 +307,7 @@ form {
   padding: 2rem;
   border-radius: 5px;
   max-width: 400px;
-  margin: 2rem auto;
+  margin: 2rem auto 0 auto;
 }
 form label {
   display: block;
@@ -312,7 +318,7 @@ form label {
 form input[type="text"],
 form input[type="email"] {
   width: 100%;
-  padding: 0.5rem;
+  padding: 0.2rem;
   margin-bottom: 1rem;
   border: 1px solid #ccc;
   border-radius: 5px;
@@ -335,4 +341,42 @@ form textarea {
   margin-bottom: 1rem;
   border: 1px solid #ccc;
   border-radius: 5px;
+}
+.drink-menu {
+  flex-grow: 1;
+  background: url("Images/concert-venue-image-2.png") no-repeat center
+    center/cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+  min-height: 100vh;
+}
+table {
+  width: 80%;
+  border-collapse: collapse;
+  border: 3px solid rgb(207, 19, 19);
+  margin: 2rem 0;
+  color: rgb(197, 192, 192);
+  font-weight: bold;
+}
+th, td {
+  border: 1px solid rgb(207, 19, 19);
+  padding: 0.5rem;
+  text-align: left;
+  font-size: 1.2rem;
+}
+tr:nth-child(even) {
+  background-color: #575555;
+}
+tr:nth-child(odd) {
+  background-color: #353333;
+}
+caption {
+  font-size: 2rem;
+  background-color: rgba(0, 0, 0, 0.6);
+  font-weight: bold;
+  margin-bottom: 1rem;
+  color: rgb(207, 19, 19);
 }
